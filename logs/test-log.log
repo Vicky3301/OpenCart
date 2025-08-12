@@ -1,0 +1,106 @@
+2025-08-11 11:19:19 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-11 11:19:19 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-11 11:19:19 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\vicky\eclipse-workspace\Proxy\testng.xml
+
+2025-08-11 11:19:35 INFO  T.TC001_AccountRegistrationTest - -------------------------------Starting TestCase 1 ------------------------------
+2025-08-11 11:19:38 INFO  T.TC001_AccountRegistrationTest - Success message: Your Account Has Been Created!
+2025-08-11 11:19:38 INFO  T.TC001_AccountRegistrationTest - -------------------------------Ending TestCase 1 ------------------------------
+2025-08-11 11:19:45 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Starting TestCase 2 ------------------------------
+2025-08-11 11:19:46 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Ending TestCase 2 ------------------------------
+2025-08-11 11:19:56 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 11:20:00 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 11:20:00 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 11:20:11 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 11:20:11 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 11:20:22 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 11:20:22 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 11:20:24 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 11:59:49 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-11 11:59:49 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-11 11:59:49 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\vicky\eclipse-workspace\Proxy\testng.xml
+
+2025-08-11 11:59:58 INFO  T.TC001_AccountRegistrationTest - -------------------------------Starting TestCase 1 ------------------------------
+2025-08-11 12:00:05 INFO  T.TC001_AccountRegistrationTest - Success message: Your Account Has Been Created!
+2025-08-11 12:00:05 INFO  T.TC001_AccountRegistrationTest - -------------------------------Ending TestCase 1 ------------------------------
+2025-08-11 12:00:10 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Starting TestCase 2 ------------------------------
+2025-08-11 12:00:11 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Ending TestCase 2 ------------------------------
+2025-08-11 12:00:22 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 12:00:24 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 12:00:24 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 12:00:35 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 12:00:35 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 12:00:46 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 12:00:46 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 12:00:48 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 12:02:14 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-11 12:02:14 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-11 12:02:14 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\vicky\eclipse-workspace\Proxy\testng.xml
+
+2025-08-11 12:02:20 INFO  T.TC001_AccountRegistrationTest - -------------------------------Starting TestCase 1 ------------------------------
+2025-08-11 12:02:23 INFO  T.TC001_AccountRegistrationTest - Success message: Your Account Has Been Created!
+2025-08-11 12:02:28 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Starting TestCase 2 ------------------------------
+2025-08-11 12:02:30 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Ending TestCase 2 ------------------------------
+2025-08-11 12:02:40 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 12:02:42 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 12:02:42 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 12:02:53 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 12:02:53 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 12:03:05 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 12:03:05 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 12:03:07 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 14:27:04 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-11 14:27:04 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-11 14:27:05 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\vicky\eclipse-workspace\Proxy\testng.xml
+
+2025-08-11 14:27:17 INFO  T.TC001_AccountRegistrationTest - -------------------------------Starting TestCase 1 ------------------------------
+2025-08-11 14:27:19 INFO  T.TC001_AccountRegistrationTest - Success message: Your Account Has Been Created!
+2025-08-11 14:27:19 INFO  T.TC001_AccountRegistrationTest - -------------------------------Ending TestCase 1 ------------------------------
+2025-08-11 14:27:26 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Starting TestCase 2 ------------------------------
+2025-08-11 14:27:28 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Ending TestCase 2 ------------------------------
+2025-08-11 14:27:35 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 14:27:37 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 14:27:37 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 14:27:47 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 14:27:47 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 14:27:58 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 14:27:58 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 14:28:00 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 17:38:00 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-11 17:38:00 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-11 17:38:17 INFO  T.TC001_AccountRegistrationTest - -------------------------------Starting TestCase 1 ------------------------------
+2025-08-11 17:38:20 INFO  T.TC001_AccountRegistrationTest - Success message: Your Account Has Been Created!
+2025-08-11 17:38:20 INFO  T.TC001_AccountRegistrationTest - -------------------------------Ending TestCase 1 ------------------------------
+2025-08-11 17:38:24 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Starting TestCase 2 ------------------------------
+2025-08-11 17:38:25 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Ending TestCase 2 ------------------------------
+2025-08-11 17:38:34 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 17:38:36 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 17:38:36 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 17:38:47 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 17:38:47 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 17:38:57 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-11 17:38:57 INFO  T.TC003_LoginDataDrivernTest - Starting TC003_LoginDataDrivenTest
+2025-08-11 17:39:00 INFO  T.TC003_LoginDataDrivernTest - TC003_LoginDataDrivenTest Ended
+2025-08-12 10:23:37 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-12 10:23:37 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-12 10:46:52 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-12 10:46:52 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-12 10:46:59 INFO  T.TC001_AccountRegistrationTest - -------------------------------Starting TestCase 1 ------------------------------
+2025-08-12 10:47:03 INFO  T.TC001_AccountRegistrationTest - Success message: Your Account Has Been Created!
+2025-08-12 10:47:03 INFO  T.TC001_AccountRegistrationTest - -------------------------------Ending TestCase 1 ------------------------------
+2025-08-12 10:47:09 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Starting TestCase 2 ------------------------------
+2025-08-12 10:55:19 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-12 10:55:19 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-12 10:55:27 INFO  T.TC001_AccountRegistrationTest - -------------------------------Starting TestCase 1 ------------------------------
+2025-08-12 10:55:30 INFO  T.TC001_AccountRegistrationTest - Success message: Your Account Has Been Created!
+2025-08-12 10:55:30 INFO  T.TC001_AccountRegistrationTest - -------------------------------Ending TestCase 1 ------------------------------
+2025-08-12 10:55:36 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Starting TestCase 2 ------------------------------
+2025-08-12 11:08:18 DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vicky\eclipse-workspace\Proxy\testng.xml"
+2025-08-12 11:08:18 WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\vicky\eclipse-workspace\Proxy\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-12 11:08:25 INFO  T.TC001_AccountRegistrationTest - -------------------------------Starting TestCase 1 ------------------------------
+2025-08-12 11:08:28 INFO  T.TC001_AccountRegistrationTest - Success message: Your Account Has Been Created!
+2025-08-12 11:08:28 INFO  T.TC001_AccountRegistrationTest - -------------------------------Ending TestCase 1 ------------------------------
+2025-08-12 11:08:32 INFO  TestCases.TC002_AccountLoginTest - -------------------------------Starting TestCase 2 ------------------------------

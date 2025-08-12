@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-11T14:27:05 IST" name="Suite" finished-at="2025-08-11T14:28:00 IST" duration-ms="55604">
+    <groups>
+      <group name="dataDriver">
+        <method signature="TC003_LoginDataDrivernTest.LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDataDrivernTest@7ac296f6]" name="LoginDDT" class="TestCases.TC003_LoginDataDrivernTest"/>
+      </group> <!-- dataDriver -->
+      <group name="Regression">
+        <method signature="TC001_AccountRegistrationTest.verify_account_registrationTest()[pri:0, instance:TestCases.TC001_AccountRegistrationTest@5f9edf14]" name="verify_account_registrationTest" class="TestCases.TC001_AccountRegistrationTest"/>
+      </group> <!-- Regression -->
+      <group name="sanity">
+        <method signature="TC002_AccountLoginTest.verify_account_login()[pri:0, instance:TestCases.TC002_AccountLoginTest@2eea88a1]" name="verify_account_login" class="TestCases.TC002_AccountLoginTest"/>
+      </group> <!-- sanity -->
+      <group name="master">
+        <method signature="TC001_AccountRegistrationTest.verify_account_registrationTest()[pri:0, instance:TestCases.TC001_AccountRegistrationTest@5f9edf14]" name="verify_account_registrationTest" class="TestCases.TC001_AccountRegistrationTest"/>
+        <method signature="TC003_LoginDataDrivernTest.LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDataDrivernTest@7ac296f6]" name="LoginDDT" class="TestCases.TC003_LoginDataDrivernTest"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2025-08-11T14:27:05 IST" name="Test" finished-at="2025-08-11T14:28:00 IST" duration-ms="55604">
+      <class name="TestCases.TC003_LoginDataDrivernTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.TC003_LoginDataDrivernTest@7ac296f6]" started-at="2025-08-11T14:27:28 IST" name="setup" finished-at="2025-08-11T14:27:34 IST" duration-ms="6001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDataDrivernTest@7ac296f6]" started-at="2025-08-11T14:27:35 IST" name="LoginDDT" data-provider="Login" finished-at="2025-08-11T14:27:37 IST" duration-ms="1623" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[vickysutar123123@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginDDT -->
+        <test-method signature="LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDataDrivernTest@7ac296f6]" started-at="2025-08-11T14:27:37 IST" name="LoginDDT" data-provider="Login" finished-at="2025-08-11T14:27:47 IST" duration-ms="10656" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[vickysutar123123@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[te123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginDDT -->
+        <test-method signature="LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDataDrivernTest@7ac296f6]" started-at="2025-08-11T14:27:47 IST" name="LoginDDT" data-provider="Login" finished-at="2025-08-11T14:27:58 IST" duration-ms="10748" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[vickysutar123@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginDDT -->
+        <test-method signature="LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDataDrivernTest@7ac296f6]" started-at="2025-08-11T14:27:58 IST" name="LoginDDT" data-provider="Login" finished-at="2025-08-11T14:28:00 IST" duration-ms="1844" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[vickysutar456@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@456]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginDDT -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.TC003_LoginDataDrivernTest@7ac296f6]" started-at="2025-08-11T14:28:00 IST" name="tearDown" finished-at="2025-08-11T14:28:00 IST" duration-ms="406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.TC003_LoginDataDrivernTest -->
+      <class name="TestCases.TC002_AccountLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.TC002_AccountLoginTest@2eea88a1]" started-at="2025-08-11T14:27:19 IST" name="setup" finished-at="2025-08-11T14:27:26 IST" duration-ms="6938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_login()[pri:0, instance:TestCases.TC002_AccountLoginTest@2eea88a1]" started-at="2025-08-11T14:27:26 IST" name="verify_account_login" finished-at="2025-08-11T14:27:28 IST" duration-ms="1471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.TC002_AccountLoginTest@2eea88a1]" started-at="2025-08-11T14:27:28 IST" name="tearDown" finished-at="2025-08-11T14:27:28 IST" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.TC002_AccountLoginTest -->
+      <class name="TestCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.TC001_AccountRegistrationTest@5f9edf14]" started-at="2025-08-11T14:27:05 IST" name="setup" finished-at="2025-08-11T14:27:17 IST" duration-ms="11971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registrationTest()[pri:0, instance:TestCases.TC001_AccountRegistrationTest@5f9edf14]" started-at="2025-08-11T14:27:17 IST" name="verify_account_registrationTest" finished-at="2025-08-11T14:27:19 IST" duration-ms="2142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registrationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.TC001_AccountRegistrationTest@5f9edf14]" started-at="2025-08-11T14:27:19 IST" name="tearDown" finished-at="2025-08-11T14:27:19 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.TC001_AccountRegistrationTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
